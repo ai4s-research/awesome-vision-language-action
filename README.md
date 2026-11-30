@@ -97,6 +97,7 @@
 
 - [FAST: Efficient Action Tokenization for VLA Models](https://arxiv.org/abs/2501.09747) — A DCT/compression-based tokenizer (Frequency-space Action Sequence Tokenization) that lets autoregressive VLAs learn high-frequency dexterous tasks where naive per-dimension binning collapses (2025).
 - [Latent Action Pretraining from Videos (LAPA)](https://arxiv.org/abs/2410.11758) — Learns discrete latent actions between video frames via a VQ-VAE, pretraining a VLA on *action-unlabeled* human video before mapping latents to robot actions (2024).
+- [NEO-VLA: From Pixels to Actions — Towards Native Vision-Language-Action Policies](https://arxiv.org/abs/2611.06918) — EvolvingLMMs-Lab's case against the pretrained-ViT orthodoxy: a 2B *encoder-free* VLA that patch-embeds pixels straight into the backbone and lets its flow-matching action expert read instruction-conditioned features from multiple depths — layer probing shows action-critical signals peak well before the final layer, so early-layer taps beat the conventional last-layer handoff even after full fine-tuning of encoder-based rivals. Trained on ~9.9K hours across 9 open dataset families: 97.4% LIBERO, best-open 89.7% LIBERO-Plus and 69.4% RoboTwin 2.0 Clean2Rand, edging π0.5 on real-robot tasks, with open code, weights, and data ([code](https://github.com/EvolvingLMMs-Lab/NEO)) (2026).
 
 ### Autoregressive & spatial/3D action
 
