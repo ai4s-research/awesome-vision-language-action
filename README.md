@@ -196,6 +196,7 @@ VLA applied to end-to-end driving — a large, fast-moving subfield distinct fro
 - [Psi-Robot/Awesome-VLA-Papers](https://github.com/Psi-Robot/Awesome-VLA-Papers) — Companion to the "Action Tokenization Perspective" survey, organized by action-token type (language, code, affordance, trajectory, latent) — a useful complementary axis.
 - [jonyzhang2023/awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) — Very broad (700+ papers, 2023-2026) across VLA, VLN, action models, sim-to-real, benchmarks, and simulators.
 - [wadeKeith/Awesome-Embodied-AI](https://github.com/wadeKeith/Awesome-Embodied-AI) — 330+ resources spanning surveys, VLA models, datasets, simulators, humanoids, and safety, for the wider embodied-AI context.
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) — Brings together a VLA model index and source links for robotics software, hardware and datasets, giving readers a bilingual route from models to implementation resources (2026).
 - [zchoi/Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) — Curated embodied-robotics/agent list focused on LLM- and VLM-driven systems.
 
 ---
