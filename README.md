@@ -112,6 +112,10 @@
 - [Towards Generalist Robot Policies: What Matters in Building VLA Models (RoboVLMs)](https://arxiv.org/abs/2412.14058) — A 600+ experiment sweep over 8 VLM backbones × 4 action-prediction formulations that turns "which architecture?" from folklore into evidence-backed design guidelines (2024).
 - [ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters](https://arxiv.org/abs/2611.21607) — Tsinghua's controlled scaling study attaching a diffusion action head to VLMs from 2B to a 552B DeepSeek-V4.1-Flash MoE backbone: frontier-scale representations keep paying off in sample efficiency (87.8% from just 10 demos), OOD robustness (45.1% LIBERO-PRO vs ≤31.3% for small backbones), and contact-sensitive precision — at 216 ms latency via sparsity, suggesting VLM backbone scale, not just action-head design, is an underexploited axis (2026).
 
+### Tactile & contact-rich action
+
+- [GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement](https://arxiv.org/abs/2612.05631) — Fudan's case that touch belongs *inside* the policy loop, not just as reactive feedback: a slow-fast vision-tactile-language-action model on a PaliGemma/flow-matching base where cumulative tactile-motion features proactively route a contact-aware MoE (slow expert) while transient tactile differences drive a fast expert that refines action chunks in a low-frequency spectral subspace — beating π0.5 across six multi-stage contact-rich real tasks on dual-arm ALOHA and Flexiv (e.g. 80% vs 60% plug insertion) and reaching 84.8% on UniVTAC sim (vs 45.7% for the π0.5 base), with tactile dynamics transferring across sensor models; Apache-2.0 code ([code](https://github.com/Shengqi77/GuidedVTLA), [project](https://shengqi77.github.io/GuidedVTLA-Web/)) (2026).
+
 ## ⚡ Efficient & Real-time VLA
 
 - [SmolVLA: A VLA for Affordable and Efficient Robotics](https://arxiv.org/abs/2506.01844) — A ~450M-param VLA trainable on one GPU and deployable on CPU, with async inference for ~2× task throughput, trained purely on community LeRobot data (2025).
