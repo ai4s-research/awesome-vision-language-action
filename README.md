@@ -26,7 +26,7 @@
 - [🏗️ Architectures & Action Representations](#️-architectures--action-representations)
 - [⚡ Efficient & Real-time VLA](#-efficient--real-time-vla)
 - [🧠 Reasoning & World-model-augmented VLA](#-reasoning--world-model-augmented-vla)
-- [🚗 Autonomous-Driving VLA](#-autonomous-driving-vla)
+- [🚗 Driving & Navigation VLA](#-driving--navigation-vla)
 - [🧪 Data, Simulation & Benchmarks](#-data-simulation--benchmarks)
 - [🗂️ Datasets](#️-datasets)
 - [💻 Open-source Models & Code](#-open-source-models--code)
@@ -156,14 +156,15 @@
 - [LaRA-VLA: Latent Reasoning VLA — Latent Thinking and Prediction for Vision-Language-Action Models](https://arxiv.org/abs/2602.01166) — ICML 2026; PKU's answer to the CoT latency tax: rather than generating explicit chain-of-thought at inference, a curriculum distills textual+visual CoT into continuous latent "thinking" slots fed back before action decoding, cutting inference latency up to 90% vs explicit-CoT VLAs while reaching 97.9% on LIBERO and 68.8% on SimplerEnv/Bridge — the latent counterpart to DeepThinkVLA's explicit-reasoning analysis, with MIT code, weights, and two structured CoT datasets ([code](https://github.com/LoveJu1y/LaRA-VLA)) (2026).
 - [UniSim: Learning Interactive Real-World Simulators](https://arxiv.org/abs/2310.06114) — A generative simulator that renders visual outcomes of both high-level instructions and low-level controls, enabling sim-only agents to transfer zero-shot to real robots (2023).
 
-## 🚗 Autonomous-Driving VLA
+## 🚗 Driving & Navigation VLA
 
-VLA applied to end-to-end driving — a large, fast-moving subfield distinct from tabletop manipulation.
+VLA applied to end-to-end driving and robot navigation — large, fast-moving subfields distinct from tabletop manipulation.
 
 - [AutoVLA: A Vision-Language-Action Model for End-to-End Autonomous Driving](https://arxiv.org/abs/2506.13757) — NeurIPS 2025; unifies reasoning and trajectory action in one model with RL-based reasoning, a reference open driving VLA (2025).
 - [OpenDriveVLA](https://github.com/DriveVLA/OpenDriveVLA) — AAAI 2026; an open end-to-end driving VLA generating reliable driving actions from 3D-grounded language and environment tokens (2025).
 - [ChainFlow-VLA: Causal Flow Planning with Vision-Language Models](https://arxiv.org/abs/2605.23270) — NeurIPS 2026; unifies causal autoregressive trajectory-mode generation with a VLM-conditioned diffusion refiner over residual space, topping the NAVSIM v1 leaderboard at 94.85 (human-level) while staying robust in ambiguous, long-tail interactive scenarios; Apache-2.0 with open weights ([code](https://github.com/AFARI-Research/ChainFlow-VLA)) (2026).
 - [Impromptu VLA: Open Weights and Open Data for Driving Vision-Language-Action Models](https://arxiv.org/abs/2505.23757) — A rare fully open driving-VLA release: an 80K-clip corner-case dataset (distilled from 2M+ source clips across 8 open datasets) with planning-oriented QA and action trajectories, plus the trained models — substantially lifting closed-loop NeuroNCAP scores and cutting collision rates ([code](https://github.com/ahydchh/Impromptu-VLA)) (2025).
+- [TIC-VLA: A Think-in-Control Vision-Language-Action Model for Robot Navigation in Dynamic Environments](https://arxiv.org/abs/2602.02459) — ICML 2026; UCLA Mobility Lab's fix for the temporal mismatch between slow VLM reasoning and real-time control: action generation is conditioned on *delayed* vision-language states plus explicit latency metadata, and a latency-consistent pipeline injects inference delays during imitation and RL training so it matches asynchronous deployment — beating prior navigation VLAs under multi-second reasoning latency in the new photo-realistic DynaNav benchmark and on a real robot, with code, a pretrained checkpoint, and reasoning datasets released (academic license) ([code](https://github.com/ucla-mobility/TIC-VLA)) (2026).
 
 ## 🧪 Data, Simulation & Benchmarks
 
