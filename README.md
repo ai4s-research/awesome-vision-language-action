@@ -186,6 +186,7 @@ VLA applied to end-to-end driving and robot navigation — large, fast-moving su
 
 ## 🗂️ Datasets
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://arxiv.org/abs/2310.08864) — Pools 60+ datasets into 1M+ trajectories across 22 embodiments; the cross-embodiment corpus underpinning OpenVLA, Octo, and most generalist policies (2023).
 - [DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset](https://arxiv.org/abs/2403.12945) — 76k trajectories (~350h) over 564 scenes and 86 tasks with synchronized multi-camera RGB and language, prized for its in-the-wild diversity (2024).
 - [BridgeData V2: A Dataset for Robot Learning at Scale](https://arxiv.org/abs/2308.12952) — 60,096 trajectories across 24 environments on a low-cost arm, supporting both goal- and language-conditioned learning (2023).
